@@ -13,7 +13,7 @@ through series rollers or straighteners.  Using a stepper motor the wire is prec
 ### LINK
 https://youtu.be/HPQbKTJPsU4
 
-BENDING MACHINE
+**BENDING MACHINE**
 Mechanism :The wire goes through a series of rollers, or straighteners. Using a synchronous belt the wire is precisely placed in the wire bending mechanism. It uses a stepper motor as well as a small servo for the bending process. There’s also another stepper motor, called the Z-axis, which actually enables the machine to create three dimensional forms. The brain of the machine is an Arduino board on a custom designed PCB.
 
 Main parts :
