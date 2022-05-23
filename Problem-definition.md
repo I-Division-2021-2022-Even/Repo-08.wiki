@@ -22,7 +22,7 @@ Need statement
 15 | What should be the thickness of the wire? | Less than 15mm |   |   | Yes
 16 | Should the machine work on battery or direct supply? | Either |   |   | Yes
 17 | Will there be wastage of the wire? | No wastage of the resource | Yes |   |  
-18 |   |   |   |   |  
+18 | Dispense invalid shape of the material  |  yes |   |  yes | |
 19 |   |   |   |   |  
 20 |   |   |   |   |  
 
