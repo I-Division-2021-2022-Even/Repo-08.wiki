@@ -29,3 +29,10 @@ Need statement
 <!--EndFragment-->
 </body>
 </html>
+
+
+### Design a user-friendly, noiseless, semiautomatic, portable bending machine which is within the dimensions 2ftx2ft, with a budget not more than 3000rs, and with a maximum weight of 4kgs. The machine can bend a string/wire of length less than 50 cm, thickness less than 15mm giving it a rectangular shape (one wire at a time) within 2 minutes, without the wastage of the resource. The machine works on either battery or an ac power supply. It also alerts the user after obtaining the desired shape.			
+			
+			
+			
+			
